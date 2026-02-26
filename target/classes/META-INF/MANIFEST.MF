@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Built-By: HHSAXE
+Build-Jdk: 21.0.6
+Implementation-Title: CDPApplication
+Implementation-Version: 1.0-SNAPSHOT
+Implementation-Vendor-Id: com.crawford.cdp
+Implementation-Vendor: Pivotal Software, Inc.
+Implementation-URL: http://projects.spring.io/spring-boot/CDP/
+Created-By: Maven Integration for Eclipse
+
